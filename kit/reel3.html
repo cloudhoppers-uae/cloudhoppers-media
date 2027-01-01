@@ -1,0 +1,158 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'PJS';src:url(pjs.woff2) format('woff2');font-weight:200 800}
+html,body{margin:0;padding:0}
+#stage{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:'PJS',Arial,sans-serif;background:#EAF7F8}
+.abs{position:absolute}
+.scene{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.cap{position:absolute;left:60px;right:60px;text-align:center;font-weight:800;color:#0B3954}
+.pill{position:absolute;left:50%;transform:translateX(-50%);background:#fff;border-radius:999px;padding:18px 44px;font-size:58px;font-weight:800;color:#0B3954;box-shadow:0 12px 30px rgba(0,0,0,.18);white-space:nowrap}
+.float{position:absolute;width:250px;height:170px;border-radius:22px;background:#fff;box-shadow:0 12px 28px rgba(11,57,84,.2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border:3px solid #fff}
+.float p{margin:0;font-size:32px;font-weight:800;color:#0B3954}
+.svc{position:absolute;left:90px;right:90px;height:150px;border-radius:32px;background:#fff;box-shadow:0 12px 28px rgba(11,57,84,.15);display:flex;align-items:center;gap:30px;padding:0 36px;box-sizing:border-box}
+.svc .ic{flex:none;width:96px;height:96px;border-radius:28px;display:flex;align-items:center;justify-content:center}
+.svc p{margin:0;font-size:46px;font-weight:800;color:#0B3954}
+.svc .ok{margin-left:auto;width:56px;height:56px;border-radius:50%;background:#0E7C86;display:flex;align-items:center;justify-content:center}
+</style></head>
+<body>
+<div id="stage">
+
+ <!-- S1 intro -->
+ <div class="scene" id="s1" style="background:linear-gradient(180deg,#7FD3D8 0%,#CDEFF1 55%,#F4FBFB 100%)">
+  <svg class="abs" width="1080" height="1920" style="left:0;top:0">
+   <g fill="#fff" opacity=".85"><ellipse cx="180" cy="330" rx="130" ry="46"/><ellipse cx="860" cy="250" rx="160" ry="52"/><ellipse cx="900" cy="620" rx="110" ry="38"/></g>
+  </svg>
+  <div class="cap" id="s1t" style="top:250px;font-size:82px;line-height:1.1">Hey, travel<br><span style="color:#F26B38">lovers!</span></div>
+  <img id="s1girl" src="pose1.png" class="abs" style="left:250px;top:720px;width:580px">
+  <svg id="s1burst" class="abs" width="1080" height="1920" style="left:0;top:0">
+   <g id="bi1"><rect x="-45" y="-30" width="90" height="60" rx="10" fill="#0B3954"/><circle r="14" fill="none" stroke="#E9C46A" stroke-width="4"/></g>
+   <g id="bi2"><path d="M-40 -10 L40 -10 L30 20 L-30 20Z" fill="#F26B38"/><path d="M-10 -40 L10 -40 L14 40 L-14 40Z" fill="#F26B38"/></g>
+   <g id="bi3"><circle r="38" fill="#7FD3D8"/><path d="M-38 0 H38 M0 -38 C 18 -18 18 18 0 38 C -18 18 -18 -18 0 -38" stroke="#0B3954" stroke-width="4" fill="none"/></g>
+   <g id="bi4"><path d="M0 -40 L10 -12 L40 -12 L16 6 L26 36 L0 18 L-26 36 L-16 6 L-40 -12 L-10 -12Z" fill="#E9C46A"/></g>
+  </svg>
+  <svg class="abs" width="1080" height="700" style="left:0;top:1320px">
+   <g fill="#FFFFFF"><circle cx="160" cy="300" r="190"/><circle cx="420" cy="200" r="230"/><circle cx="700" cy="230" r="220"/><circle cx="940" cy="320" r="190"/><rect x="0" y="300" width="1080" height="400"/></g>
+   <g fill="#E3F4F5"><circle cx="300" cy="420" r="120"/><circle cx="820" cy="450" r="130"/></g>
+  </svg>
+  <div class="cap" id="s1n" style="top:1560px;font-size:58px;line-height:1.25">I'm <span style="color:#0E7C86">Shrisha</span>,<br><span style="font-size:42px;color:#5A7482">your little travel buddy from Cloud Hoppers</span></div>
+ </div>
+
+ <!-- S2 confusion -->
+ <div class="scene" id="s2" style="background:linear-gradient(180deg,#F4FBFB 0%,#E3F2F4 100%)">
+  <div class="cap" id="s2t" style="top:170px;font-size:64px;line-height:1.15">Confused about<br>planning a trip?</div>
+  <img id="s2girl" src="pose2.png" class="abs" style="left:345px;top:760px;width:390px">
+  <div id="qm" class="abs" style="left:470px;top:600px;font-size:130px;font-weight:800;color:#F26B38">?</div>
+  <div id="qm2" class="abs" style="left:610px;top:640px;font-size:90px;font-weight:800;color:#0E7C86">?</div>
+  <div class="float" id="f1"><svg width="60" height="60" viewBox="0 0 24 24" fill="#0E7C86"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg><p>Flight tickets</p></div>
+  <div class="float" id="f2"><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#0B3954" stroke-width="2.2"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="10" r="3.5"/><path d="M9 17h6"/></svg><p>Visa papers</p></div>
+  <div class="float" id="f3"><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#F26B38" stroke-width="2.2" stroke-linejoin="round"><path d="M3 21V7l9-4 9 4v14"/><path d="M9 21v-6h6v6"/></svg><p>Hotel booking</p></div>
+  <div class="float" id="f4"><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="2.2" stroke-linejoin="round"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg><p>Maps &amp; plans</p></div>
+  <div id="flash" class="abs" style="left:0;top:0;width:1080px;height:1920px;background:#FFFFFF;opacity:0"></div>
+  <svg id="snap" class="abs" width="400" height="400" style="left:600px;top:820px"><g stroke="#F26B38" stroke-width="10" stroke-linecap="round"><path d="M200 60 V120"/><path d="M200 280 V340"/><path d="M60 200 H120"/><path d="M280 200 H340"/><path d="M100 100 L140 140"/><path d="M260 260 L300 300"/><path d="M300 100 L260 140"/><path d="M140 260 L100 300"/></g></svg>
+  <div class="cap" id="s2r" style="top:1560px;font-size:72px;line-height:1.15">Relax! You've got<br><span style="color:#0E7C86">Cloud Hoppers!</span></div>
+ </div>
+
+ <!-- S3 destinations -->
+ <div class="scene" id="s3">
+  <div id="bgs"></div>
+  <div class="pill" id="dname" style="top:170px;z-index:5">Dubai</div>
+  <img id="s3girl" src="pose3.png" class="abs" style="left:300px;top:1200px;width:470px;z-index:5">
+  <div class="cap" id="s3c" style="z-index:5;top:300px;font-size:42px;color:#FFFFFF"><span style="display:inline-block;background:rgba(11,57,84,.72);border-radius:999px;padding:12px 32px">Travel dreams into memories</span></div>
+ </div>
+
+ <!-- S4 services -->
+ <div class="scene" id="s4" style="background:linear-gradient(180deg,#FFFFFF 0%,#E3F4F5 100%)">
+  <div class="cap" id="s4t" style="top:140px;font-size:66px;line-height:1.15">How we <span style="color:#0E7C86">help you hop</span></div>
+  <div class="svc" id="v1" style="top:330px"><div class="ic" style="background:#E3F4F5"><svg width="56" height="56" viewBox="0 0 24 24" fill="#0E7C86"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg></div><p>Flights</p><div class="ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div></div>
+  <div class="svc" id="v2" style="top:510px"><div class="ic" style="background:#E6EDF3"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#0B3954" stroke-width="2.2"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="10" r="3.5"/><path d="M9 17h6"/></svg></div><p>Visa assistance</p><div class="ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div></div>
+  <div class="svc" id="v3" style="top:690px"><div class="ic" style="background:#FDEBE3"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#F26B38" stroke-width="2.2" stroke-linejoin="round"><path d="M3 21V7l9-4 9 4v14"/><path d="M9 21v-6h6v6"/></svg></div><p>Hotels</p><div class="ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div></div>
+  <div class="svc" id="v4" style="top:870px"><div class="ic" style="background:#E3F4F5"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="2.2" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V4h6v3"/><path d="M4 12h16"/></svg></div><p>Holiday packages</p><div class="ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div></div>
+  <div class="svc" id="v5" style="top:1050px"><div class="ic" style="background:#FDEBE3"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#F26B38" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><p>Personalized journeys</p><div class="ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div></div>
+  <img id="s4girl" src="pose2.png" class="abs" style="left:100px;top:1250px;width:360px">
+  <div class="abs" id="s4band" style="left:480px;right:70px;top:1460px;border-radius:40px;background:#F26B38;color:#fff;text-align:center;font-size:52px;font-weight:800;padding:34px 20px;line-height:1.2;box-shadow:0 14px 30px rgba(242,107,56,.35)">Let's make<br>it happen!</div>
+ </div>
+
+ <!-- S5 closing -->
+ <div class="scene" id="s5" style="background:linear-gradient(180deg,#7FD3D8 0%,#CDEFF1 50%,#FFFFFF 100%)">
+  <svg id="plane" class="abs" width="260" height="120" viewBox="0 0 260 120" style="left:0;top:0"><path d="M10 70 Q 60 66 120 60 L200 28 L222 34 L172 62 L240 58 Q 256 60 240 68 L172 76 L214 104 L194 108 L122 80 Q 60 76 10 74Z" fill="#0B3954"/><path d="M120 60 L160 20 L176 24 L150 62Z" fill="#F26B38"/></svg>
+  <svg id="trail" class="abs" width="1080" height="1920" style="left:0;top:0"><path id="trailp" d="" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-dasharray="6 18" opacity=".9"/></svg>
+  <img id="s5logo" src="logo.svg" class="abs" style="left:140px;top:360px;width:800px">
+  <div class="cap" id="s5a" style="top:720px;font-size:58px;line-height:1.2">Life is too short to<br>stay in one place.</div>
+  <div class="cap" id="s5b" style="top:760px;font-size:58px;line-height:1.2;color:#0E7C86">Pack your bags,<br>dream bigger!</div>
+  <img id="s5girl" src="pose2.png" class="abs" style="left:345px;top:1170px;width:390px">
+ </div>
+
+ <!-- Final -->
+ <div class="scene" id="s6" style="background:#FFFFFF">
+  <svg class="abs" width="1080" height="1920" style="left:0;top:0"><circle cx="980" cy="160" r="240" fill="#E3F4F5"/><circle cx="90" cy="1780" r="280" fill="#E3F4F5"/><path d="M-40 1500 Q 540 1250 1120 1420" fill="none" stroke="#F26B38" stroke-width="5" stroke-dasharray="4 18" stroke-linecap="round" opacity=".6"/></svg>
+  <img id="s6logo" src="logo.svg" class="abs" style="left:110px;top:640px;width:860px">
+  <div class="cap" id="s6a" style="top:1000px;font-size:56px;color:#0B3954">Your next adventure<br><span style="color:#F26B38">starts here.</span></div>
+  <div class="abs" id="s6w" style="left:190px;right:190px;top:1250px;border-radius:999px;background:#0B3954;color:#fff;text-align:center;font-size:44px;font-weight:800;padding:26px 0">www.cloudhopperss.com</div>
+ </div>
+
+</div>
+<script src="scenes.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>1-Math.pow(1-cl(x),3);
+const eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const back=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);};
+function pop(el,t,s,d=0.45,dy=40){const p=(t-s)/d;if(p<=0){el.style.opacity=0;el.style.transform=`translateY(${dy}px) scale(.6)`;return;}el.style.opacity=cl(p*2);el.style.transform=`translateY(${(1-eo(p))*dy}px) scale(${0.6+0.4*back(p)})`;}
+function fade(el,t,s,d=0.4,dy=30){const p=(t-s)/d;el.style.opacity=cl(p);el.style.transform=`translateY(${(1-eo(p))*dy}px)`;}
+function vis(id,t,a,b,fd=0.35){const el=$(id);let o=1;if(t<a||t>b+fd)o=0;else if(t>b)o=1-(t-b)/fd;el.style.opacity=o;el.style.display=o>0?'block':'none';}
+const O=0.3; // audio offset
+const S=[0,5.16,11.04,18.11,25.63,27.75,30.0];
+const DEST=[["dubai","Dubai",11.04],["bali","Bali",12.3],["thailand","Thailand",13.45],["vietnam","Vietnam",14.6],["singapore","Singapore",15.75],["maldives","Maldives",16.9]];
+const bgs=$('bgs');DEST.forEach(d=>{const e=document.createElement('div');e.className='abs';e.id='bg_'+d[0];e.style.cssText='left:0;top:0;width:1080px;height:1920px';e.innerHTML=SC[d[0]];bgs.appendChild(e);});
+window.render=function(t){
+ vis('s1',t,S[0],S[1]);vis('s2',t,S[1],S[2]);vis('s3',t,S[2],S[3]);vis('s4',t,S[3],S[4]);vis('s5',t,S[4],S[5]);vis('s6',t,S[5],S[6]);
+ // S1: Shrisha pops from behind cloud, waves, backpack burst
+ fade($('s1t'),t,0.15,0.45);
+ const g=$('s1girl');const p=cl((t-0.2)/0.7);g.style.transform=`translateY(${(1-back(p))*620}px) rotate(${t>0.9?Math.sin(t*7)*3:0}deg)`;
+ fade($('s1n'),t,1.9,0.45,20);
+ [['bi1',-260,-300],['bi2',240,-340],['bi3',-330,-80],['bi4',300,-120]].forEach((b,i)=>{const s=3.0+i*0.15;const q=cl((t-s)/0.7);const el=$(b[0]);
+   const x=700+b[1]*eo(q), y=1120+b[2]*eo(q);el.setAttribute('transform',`translate(${x} ${y}) rotate(${q*200}) scale(${q>0?0.4+0.8*eo(q):0})`);el.style.opacity=q>0?1:0;});
+ // S2: confusion
+ const t2=t;fade($('s2t'),t,S[1]+0.05,0.45);
+ const gg=$('s2girl');gg.style.transform=`rotate(${t<8.74?Math.sin(t*3)*5:0}deg) translateY(${Math.sin(t*2)*8}px)`;
+ const qv=t<8.74?cl((t-5.5)/0.4):1-cl((t-8.74)/0.3);$('qm').style.opacity=qv;$('qm2').style.opacity=qv;$('qm').style.transform=`translateY(${Math.sin(t*4)*12}px) rotate(${Math.sin(t*3)*12}deg)`;$('qm2').style.transform=`translateY(${Math.cos(t*4)*12}px)`;
+ const FL=[['f1',6.34,0],['f2',6.93,1],['f3',7.56,2],['f4',8.08,3]];
+ FL.forEach(f=>{const el=$(f[0]);const ang=t*0.7+f[2]*Math.PI/2;const rx=360,ry=430;let x=540+rx*Math.cos(ang)-125, y=1080+ry*Math.sin(ang)*0.75-85;
+   let o=cl((t-5.45-f[2]*0.12)/0.4);let sc=1;
+   if(t>f[1]&&t<f[1]+0.6){sc=1+0.18*Math.sin((t-f[1])/0.6*Math.PI);el.style.borderColor='#F26B38';}else el.style.borderColor='#fff';
+   if(t>8.74){const k=eio((t-8.74)/0.5);x+= (x-415)*k*2.5;y+=(y-995)*k*2.5;o*=1-k;}
+   el.style.opacity=o;el.style.left=x+'px';el.style.top=y+'px';el.style.transform=`scale(${sc}) rotate(${Math.sin(ang*2)*6}deg)`;});
+ const fl=cl(1-Math.abs(t-8.79)/0.18);$('flash').style.opacity=fl*0.75;
+ const sn=cl((t-8.64)/0.15)*cl(1-(t-9.04)/0.3);$('snap').style.opacity=sn;$('snap').style.transform=`scale(${0.6+0.6*cl((t-8.64)/0.4)})`;
+ pop($('s2r'),t,8.89,0.45,30);
+ // S3: destinations
+ let cur=0;DEST.forEach((d,i)=>{if(t>=d[2])cur=i;});
+ DEST.forEach((d,i)=>{const el=$('bg_'+d[0]);const st=d[2];let o=0,x=0;
+   if(i===cur){const q=cl((t-st)/0.45);o=1;x=(1-eo(q))*1080;if(i===0)x=0;}
+   else if(i===cur-1){const q=cl((t-DEST[cur][2])/0.45);o=1;x=-eo(q)*400;}
+   el.style.display=o?'block':'none';el.style.transform=`translateX(${x}px)`;el.style.zIndex=i===cur?2:1;});
+ const dn=$('dname');dn.textContent=DEST[cur][1];const dq=cl((t-DEST[cur][2]-0.15)/0.35);dn.style.opacity=cl(dq*2);dn.style.transform=`translateX(-50%) scale(${0.6+0.4*back(dq)})`;
+ const hs=DEST[cur][2];const hq=cl((t-hs)/0.55);const hop=Math.sin(hq*Math.PI)*380;const sg=$('s3girl');
+ sg.src=(cur%2===0)?'pose3.png':'pose1.png';sg.style.width=(cur%2===0)?'470px':'380px';sg.style.left=(cur%2===0)?'300px':'350px';sg.style.top=(cur%2===0)?'1200px':'1180px';
+ sg.style.transform=`translateY(${-hop + (1-cl((t-S[2])/0.5))*700}px) rotate(${(hq<1?Math.sin(hq*Math.PI)*-8:Math.sin(t*4)*2)}deg)`;
+ fade($('s3c'),t,14.8,0.5);
+ // S4: services
+ fade($('s4t'),t,S[3]+0.05,0.45);
+ [['v1',18.2],['v2',19.95],['v3',21.2],['v4',22.1],['v5',23.0]].forEach(v=>{const el=$(v[0]);const q=cl((t-v[1])/0.45);el.style.opacity=cl(q*2);el.style.transform=`translateX(${(1-back(q))*-700}px)`;});
+ const g4=$('s4girl');const q4=cl((t-S[3])/0.55);g4.style.transform=`translateY(${(1-back(q4))*600+Math.sin(t*3)*8}px)`;
+ pop($('s4band'),t,24.4,0.45,30);
+ // S5: closing, airplane takes off
+ pop($('s5logo'),t,S[4]+0.1,0.5,20);$('s5a').style.display='none';fade($('s5b'),t,25.85,0.4);
+ const g5=$('s5girl');const q5=cl((t-S[4]-0.3)/0.55);g5.style.transform=`translateY(${(1-back(q5))*600+Math.sin(t*3)*6}px)`;
+ const pq=cl((t-25.75)/2.0);const bz=u=>{const x0=-260,y0=1500,x1=540,y1=1450,x2=1200,y2=80;const a=(1-u)*(1-u),b=2*u*(1-u),c=u*u;return [a*x0+b*x1+c*x2,a*y0+b*y1+c*y2];};
+ const [px,py]=bz(eio(pq));const [qx,qy]=bz(cl(eio(pq)+0.01));const ang=Math.atan2(qy-py,qx-px)*180/Math.PI;
+ $('plane').style.transform=`translate(${px-130}px,${py-60}px) rotate(${ang}deg)`;$('plane').style.opacity=pq>0&&pq<1?1:0;
+ let d='';if(pq>0){for(let k=0;k<=30;k++){const u=eio(pq)*k/30;const [x,y]=bz(u);d+=(k?'L':'M')+x.toFixed(1)+' '+y.toFixed(1);}}$('trailp').setAttribute('d',d);
+ // Final
+ pop($('s6logo'),t,S[5]+0.1,0.55,20);fade($('s6a'),t,S[5]+0.7,0.45);pop($('s6w'),t,S[5]+1.2,0.45,20);
+};
+render(0);
+</script>
+</body></html>
