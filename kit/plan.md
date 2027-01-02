@@ -32,8 +32,9 @@ Week number W = D div 7. Country = list[W mod length]. Theme = themes[D mod 7].
 
 ## Shrisha's ending (every reel)
 - Always: "Like, subscribe and share for more travel videos like this!"
-- Plus, alternating by day: even D: "Plan your trip at cloudhopperss dot com"; odd D: "Download our Cloud Hoppers app and chat with me!" ONLY if the app line below says LIVE; until then use "WhatsApp us to plan your trip" instead.
-- App status: COMING SOON (change to LIVE with the Play Store and App Store links when the app is published)
+- Plus, alternating by day: even D: "Plan your trip at cloudhopperss dot com"; odd D: "Download the Cloud Hoppers app and chat with me!"
+- App status: LIVE on Google Play and the Apple App Store (owner confirmed 2 Jan 2027). On app days (odd D) the reel end card and the flyer footer line say "Get the Cloud Hoppers app on Google Play & App Store", and the caption adds: "Download the Cloud Hoppers app: Android https://play.google.com/store/apps/details?id=com.cloudhopperss.app · iPhone: search Cloud Hoppers on the App Store".
+- App Store link: (to be added; until then use the "search Cloud Hoppers on the App Store" wording)
 
 ## Accuracy
 Every fact, quiz answer, date, history point, currency, time difference and visa statement must be checked with a web search that day (prefer official tourism or government sites). If a fact cannot be confirmed, leave it out. Never state visa rules for a country that is not in the live visa list. No prices.
