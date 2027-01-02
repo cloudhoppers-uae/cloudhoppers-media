@@ -8,3 +8,7 @@
 
 Brand colours: navy #0B2545 to teal #01878D, aqua #7FD3D8, orange accent #FF9A6B.
 Website www.cloudhopperss.com · Call/WhatsApp India +91 99146 14627 · UAE +971 56 370 9621
+
+## Hop Talk (weekly podcast, draft)
+- Host: Shishir (doodle of the owner, navy blazer, teal shirt, orange pocket square). Voice: ElevenLabs voice_id `H4tUYi5OEjImwZuu5FjE` ("Shishir – Hop Talk host"), model `eleven_v4`
+- Co-host/answers: Shrisha (voice_id `z82PU3RDaSfIRqOse7av`)
